@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family:Font_M;
+  src: url('/fonts/Trap-Medium.otf');
+}
+
+@font-face {
+  font-family:Font_SB;
+  src: url('/fonts/Trap-SemiBold.otf');
+}
+
+body {
+  background: black;
+  overflow-x: hidden;
+}
+
+.Font_M{
+  font-family:Font_M;
+}
+.Font_SB{
+  font-family:Font_SB;
+}
+
+
+.bg-grid {
+  background-image: 
+    linear-gradient(rgba(255,255,255,0.1) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,0.1) 1px, transparent 1px);
+
+  background-size: 40px 40px;
+}
